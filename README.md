@@ -12,29 +12,49 @@ I architect first-principles machine learning foundations, non-Euclidean geometr
 
 ---
 
-## 🏆 GitHub Profile Achievements & Badges
+## 🏆 GitHub Achievements & Verified Skills
 
-### 🌟 Official GitHub Achievements Showcase
+### Official GitHub achievements
+GitHub awards these badges automatically when account activity meets its published criteria. They cannot be manually added or self-awarded. Any official badges earned by this account are shown by GitHub on the profile's Achievements section.
+
+> This README does not display unverified official achievement icons. The profile owner can add a link to the live GitHub Achievements section here after checking which badges have actually been awarded.
+
+[View the live GitHub profile and earned achievements](https://github.com/rishav-raj-quant)
+
+### Technical skill badges
+These badges describe the technologies and subject areas represented in this profile; they are not GitHub-awarded achievements.
+
 <p align="left">
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pull-shark-default.png" width="75" alt="Pull Shark" title="Pull Shark - Merged PRs" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pair-extraordinaire-default.png" width="75" alt="Pair Extraordinaire" title="Pair Extraordinaire - Co-authored commits" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/galaxy-brain-default.png" width="75" alt="Galaxy Brain" title="Galaxy Brain - Accepted discussion answers" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/yolo-default.png" width="75" alt="YOLO" title="YOLO - Merged PR without review" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/quickdraw-default.png" width="75" alt="Quickdraw" title="Quickdraw - Closed issue/PR within 5 min" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/starstruck-default.png" width="75" alt="Starstruck" title="Starstruck - High-star repository" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/arctic-code-vault-contributor-default.png" width="75" alt="Arctic Code Vault Contributor" title="Arctic Code Vault Contributor" />
-  <img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/public-sponsor-default.png" width="75" alt="Public Sponsor" title="Public Sponsor - Sponsored open source" />
+  <img src="https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-Data-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Machine_Learning-Projects-0A7B83?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/AI%20%26%20LLMs-Research-6C47FF?style=for-the-badge" alt="AI and LLMs" />
+  <img src="https://img.shields.io/badge/Quant_Finance-Research-176B87?style=for-the-badge" alt="Quantitative Finance" />
+  <img src="https://img.shields.io/badge/Risk_Analytics-Banking-0B8457?style=for-the-badge" alt="Risk Analytics" />
+  <img src="https://img.shields.io/badge/Cloud_%26_DevOps-Engineering-EA6A20?style=for-the-badge" alt="Cloud and DevOps" />
+  <img src="https://img.shields.io/badge/C%2B%2B-Systems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
 
-### 🎖️ AI & Mathematical Research Mastery Badges
+### Custom project milestones
+The custom research badges below are project labels created for this portfolio. They are not official GitHub achievements or independent certifications. Keep each badge only while its linked repository contains evidence that supports the claim.
+
 <p align="left">
-  <img src="badges/badge_foundry_grandmaster.svg" width="75" alt="Foundry Grandmaster" title="Foundry Grandmaster - 16 Submodules Verified" />
-  <img src="badges/badge_causal_oracle.svg" width="75" alt="Causal Oracle" title="Causal Oracle - Continuous DAGs & DML" />
-  <img src="badges/badge_hyperbolic_voyager.svg" width="75" alt="Hyperbolic Voyager" title="Hyperbolic Voyager - Poincaré & Neural ODE" />
-  <img src="badges/badge_tensor_titan.svg" width="75" alt="Tensor Titan" title="Tensor Titan - Neurosymbolic Tensor-Train" />
-  <img src="badges/badge_stochastic_alchemist.svg" width="75" alt="Stochastic Alchemist" title="Stochastic Alchemist - Neural SDEs & EVT" />
-  <img src="badges/badge_hft_lightning.svg" width="75" alt="HFT Lightning" title="HFT Lightning - Sub-microsecond Matching Engine" />
+  <img src="badges/badge_foundry_grandmaster.svg" width="75" alt="Foundry project milestone" title="Foundry project milestone" />
+  <img src="badges/badge_causal_oracle.svg" width="75" alt="Causal research project milestone" title="Causal research project milestone" />
+  <img src="badges/badge_hyperbolic_voyager.svg" width="75" alt="Geometric learning project milestone" title="Geometric learning project milestone" />
+  <img src="badges/badge_tensor_titan.svg" width="75" alt="Tensor methods project milestone" title="Tensor methods project milestone" />
+  <img src="badges/badge_stochastic_alchemist.svg" width="75" alt="Stochastic modelling project milestone" title="Stochastic modelling project milestone" />
+  <img src="badges/badge_hft_lightning.svg" width="75" alt="Low-latency systems project milestone" title="Low-latency systems project milestone" />
 </p>
+
+### How to earn more genuine GitHub achievements
+- Contribute useful changes to public repositories and get pull requests merged.
+- Participate in GitHub Discussions and have helpful answers accepted.
+- Collaborate transparently with other contributors.
+- Maintain and improve repositories that attract genuine stars from users.
+- Take part in open-source projects and community programmes when eligible.
+
+Never create artificial stars, duplicate low-value repositories, or use meaningless pull requests to chase badges. Focus on useful contributions and verifiable project quality.
 
 ---
 
