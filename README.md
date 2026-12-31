@@ -51,6 +51,7 @@ I work at the intersection of data analytics, machine learning and financial ser
 | **Algorithmic trading** | A basic strategy and backtesting scaffold. The main engine's data, signal, execution and risk methods remain placeholders. | [Algorithmic Trading Engine](https://github.com/rishav-raj-quant/algorithmic-trading-engine) |
 | **Portfolio optimisation** | A single-file HMM/CVXPY prototype with turnover-cost and backtesting functions. Regime labelling and one bear-state constraint still need refinement. | [Adaptive Risk-Aware Portfolio Optimizer](https://github.com/rishav-raj-quant/Adaptive-Risk-Aware-Portfolio-Optimizer) |
 | **Market-data architecture** | A design note for a streaming market-data platform; it is not yet a working Kafka/Spark pipeline. The Order Flow Predictor repository is currently an outline only. | [Advanced Market Data Platform](https://github.com/rishav-raj-quant/Advanced-Market-Data-Analytics-Platform-with-Stream-Processing) · [Order Flow Predictor](https://github.com/rishav-raj-quant/Order-Flow-Predictor-Engine) |
+| **Cloud FinOps and infrastructure analysis** | Queueing-based capacity estimates, a HiGHS fleet optimiser and Karpenter plan generation; a discrete-event scaling simulator; and Kubernetes/Terraform policy checks with static cost estimates. All examples use synthetic traces or local manifests rather than live cloud billing or cluster changes. | [CostScale Control Plane](https://github.com/rishav-raj-quant/costscale-control-plane) · [FinOps Scaling Twin](https://github.com/rishav-raj-quant/finops-scaling-twin) · [ScaleGuard IaC](https://github.com/rishav-raj-quant/scaleguard-iac) |
 | **Market-making simulation** | An in-memory order book, matching engine, basic inventory/drawdown checks and strategy experiments. The API state is a local example, not a live exchange control plane. | [Market Making Simulator](https://github.com/rishav-raj-quant/market-maker-algo) |
 | **Order-book systems** | A C++ order-book and SPSC queue experiment using synthetic order events; the reported timing is local simulation timing, not exchange-feed latency. | [C++ Limit Order Book Simulation](https://github.com/rishav-raj-quant/submicrosecond-lob-engine) |
 | **Concurrent depth visualisation** | A TypeScript/React depth-of-book console using worker threads and shared memory with generated order flow. No live exchange connection or verified latency guarantee. | [ApexDepthBook](https://github.com/rishav-raj-quant/APEX_DEPTH_BOOK) |
@@ -162,28 +163,28 @@ ai-ml-algorithmic-foundry/
 ## 🔬 Standalone AI & Mathematical Research Repositories
 
 1. **[causal-manifold-scm](https://github.com/rishav-raj-quant/causal-manifold-scm)**
-   - Augmented Lagrangian Continuous DAG Discovery ($\text{Tr}(\exp(W \odot W)) - d = 0$).
-   - Double Machine Learning (DML) CATE with Neyman-Orthogonal cross-fitting & Conformal Counterfactual bands.
+   - NOTEARS-style continuous DAG optimisation, structural causal models and Double Machine Learning with cross-fitting.
+   - Includes conformal interval experiments and synthetic-data tests; no real-world causal claim is made.
 2. **[riemannian-topological-flow](https://github.com/rishav-raj-quant/riemannian-topological-flow)**
-   - Poincaré Ball ($\mathbb{H}^n$) & Spherical ($\mathbb{S}^n$) Riemannian Geometry.
-   - Pontryagin Adjoint Neural ODE Continuous Integration & Vietoris-Rips Persistent Landscapes $\lambda_k(t)$.
+   - Poincaré-ball and spherical manifold operations, numerical ODE flow and Vietoris–Rips persistence summaries.
+   - Tested on selected synthetic examples; not a trained production model.
 3. **[neural-sde-extremes](https://github.com/rishav-raj-quant/neural-sde-extremes)**
-   - Itô-Euler-Maruyama & Strong Order 1.0 Milstein Stochastic Differential Equation Solvers.
-   - Jump-Diffusion SDEs (Merton & Kou) + Extreme Value Theory (EVT) GPD POT & Martingale CUSUM-SPRT.
+   - Euler–Maruyama and Milstein-style SDE solvers, jump-diffusion examples, Peaks-Over-Threshold/GPD fitting and drift-monitoring experiments.
+   - Uses simulated paths rather than live market data.
 4. **[bayesian-active-surrogate](https://github.com/rishav-raj-quant/bayesian-active-surrogate)**
-   - Deep Kernel Learning Gaussian Processes with Spectral Mixture Kernels.
-   - $O(N)$ Lanczos Krylov Tridiagonalization & $q\text{-EHVI}$ Multi-Objective Pareto Active Learning.
+   - Gaussian-process regression, covariance kernels, Lanczos numerical approximations, Thompson sampling and multi-objective acquisition functions.
+   - Tests use small synthetic benchmark problems.
 5. **[neurosymbolic-tensor-verifier](https://github.com/rishav-raj-quant/neurosymbolic-tensor-verifier)**
-   - Continuous t-Norm First-Order Logic Relaxations (Product, Łukasiewicz, Gödel).
-   - High-order CP-ALS, Tucker HOSVD, Tensor-Train factorizations & Spectral Lipschitz Lyapunov Stability Certificates.
+   - Differentiable t-norm logic, CP/Tucker/tensor-train utilities and sampled Lyapunov-style diagnostics.
+   - The sampled checks are not formal proofs of system stability.
 
 ---
 
-## ⚡ High-Frequency Quantitative Engineering & Systems
+## ⚡ Quantitative Engineering & Systems
 
-* **[submicrosecond-lob-engine](https://github.com/rishav-raj-quant/submicrosecond-lob-engine)**: C++ project exploring limit-order-book data structures, lock-free queues and performance-oriented parsing. Benchmark claims should be read alongside reproducible test conditions.
-* **[helix-live-execution-oms](https://github.com/rishav-raj-quant/helix-live-execution-oms)**: Event-driven algorithmic execution OMS with dynamic Donchian volatility channels and real-time risk guards.
-* **[market_maker_algo](https://github.com/rishav-raj-quant/market_maker_algo)**: Multi-threaded Avellaneda-Stoikov market maker combining Cython C-extensions, Kafka streaming, and Redis caching.
+- **[submicrosecond-lob-engine](https://github.com/rishav-raj-quant/submicrosecond-lob-engine)** — C++20 order-book and SPSC queue experiment using synthetic order events. Its local timing demo is not a live exchange-feed latency benchmark.
+- **[helix-live-execution-oms](https://github.com/rishav-raj-quant/helix-live-execution-oms)** — Python execution prototype with a simulated default feed and optional Kotak Neo API integration. Configured with valid credentials, it can submit real MIS market orders; its risk checks are basic and have not been independently validated.
+- **[market-maker-algo](https://github.com/rishav-raj-quant/market-maker-algo)** — local market-making simulator with an in-memory order book, strategy experiments, basic risk checks and a mock API. The Docker Compose file includes Kafka/Redis services, but the API is not a live exchange control plane.
 
 ---
 
