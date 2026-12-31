@@ -1,60 +1,44 @@
 # Hello, I'm Rishav Raj 👋
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Role-Principal_AI_Researcher_%26_Quant-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8" alt="Role" />
-  <img src="https://img.shields.io/badge/Foundry-16_AI%2FML_Modules_Verified-10b981?style=for-the-badge&logo=affinitydesigner&logoColor=white" alt="Foundry" />
+  <img src="https://img.shields.io/badge/Role-Senior_Data_Analyst_%26_Quant_Finance-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8" alt="Role" />
+  <img src="https://img.shields.io/badge/AI_ML-Learning_Projects-10b981?style=for-the-badge&logo=affinitydesigner&logoColor=white" alt="Foundry" />
   <img src="https://img.shields.io/badge/Volatility_Lab-GARCH_%26_HAR--RV_%26_ML-6366f1?style=for-the-badge&logo=apachespark&logoColor=white" alt="Volatility Lab" />
   <img src="https://img.shields.io/badge/Paradigms-Pure_NumPy_First_Principles-fbbf24?style=for-the-badge&logo=numpy&logoColor=black" alt="First Principles" />
 </p>
 
-### 🔮 Quantitative Systems Architect & Mathematical Machine Learning Researcher
-I architect first-principles machine learning foundations, non-Euclidean geometric deep learning manifolds, stochastic calculus engines, causal discovery systems, and microsecond-level algorithmic trading frameworks.
+### Data Science, Machine Learning & Quantitative Finance
+I am a Senior Data Analyst with experience in banking and credit-risk analytics. My work and learning interests include Python, SQL, machine learning, financial markets, quantitative research and cloud-based data systems. I use this profile to document projects, experiments and concepts I am developing.
 
 ---
 
-## 🏆 GitHub Achievements & Verified Skills
+## GitHub profile and technical interests
 
-### Official GitHub achievements
-GitHub awards these badges automatically when account activity meets its published criteria. They cannot be manually added or self-awarded. Any official badges earned by this account are shown by GitHub on the profile's Achievements section.
+This profile includes a mix of personal projects, learning exercises and research prototypes. The repositories vary in scope and maturity; a topic or technology listed here should not be read as a claim of production deployment, professional certification or independently verified performance.
 
-> This README does not display unverified official achievement icons. The profile owner can add a link to the live GitHub Achievements section here after checking which badges have actually been awarded.
+### Technical areas
 
-[View the live GitHub profile and earned achievements](https://github.com/rishav-raj-quant)
+- **Data science:** Python, SQL, data cleaning, exploratory analysis and visualization.
+- **Machine learning:** supervised learning, model evaluation, feature engineering and interpretability.
+- **Banking and risk:** credit-risk analytics and quantitative risk concepts.
+- **Finance:** financial statement analysis, derivatives and quantitative research.
+- **Engineering:** APIs, cloud fundamentals, data pipelines and reproducible development.
 
-### Technical skill badges
-These badges describe the technologies and subject areas represented in this profile; they are not GitHub-awarded achievements.
+### GitHub achievements
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-Data-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Machine_Learning-Projects-0A7B83?style=for-the-badge" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/AI%20%26%20LLMs-Research-6C47FF?style=for-the-badge" alt="AI and LLMs" />
-  <img src="https://img.shields.io/badge/Quant_Finance-Research-176B87?style=for-the-badge" alt="Quantitative Finance" />
-  <img src="https://img.shields.io/badge/Risk_Analytics-Banking-0B8457?style=for-the-badge" alt="Risk Analytics" />
-  <img src="https://img.shields.io/badge/Cloud_%26_DevOps-Engineering-EA6A20?style=for-the-badge" alt="Cloud and DevOps" />
-  <img src="https://img.shields.io/badge/C%2B%2B-Systems-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-</p>
+Official GitHub achievements are awarded by GitHub when account activity meets its criteria. They cannot be added manually. [View the live achievements section](https://github.com/rishav-raj-quant?tab=achievements).
 
-### Custom project milestones
-The custom research badges below are project labels created for this portfolio. They are not official GitHub achievements or independent certifications. Keep each badge only while its linked repository contains evidence that supports the claim.
+The technology badges below are profile labels, not official GitHub achievements or certifications.
 
 <p align="left">
-  <img src="badges/badge_foundry_grandmaster.svg" width="75" alt="Foundry project milestone" title="Foundry project milestone" />
-  <img src="badges/badge_causal_oracle.svg" width="75" alt="Causal research project milestone" title="Causal research project milestone" />
-  <img src="badges/badge_hyperbolic_voyager.svg" width="75" alt="Geometric learning project milestone" title="Geometric learning project milestone" />
-  <img src="badges/badge_tensor_titan.svg" width="75" alt="Tensor methods project milestone" title="Tensor methods project milestone" />
-  <img src="badges/badge_stochastic_alchemist.svg" width="75" alt="Stochastic modelling project milestone" title="Stochastic modelling project milestone" />
-  <img src="badges/badge_hft_lightning.svg" width="75" alt="Low-latency systems project milestone" title="Low-latency systems project milestone" />
+  <img src="https://img.shields.io/badge/Python-Programming-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-Data-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Machine_Learning-Projects-0A7B83?style=flat-square" alt="Machine Learning projects" />
+  <img src="https://img.shields.io/badge/Banking-Credit_Risk-0B8457?style=flat-square" alt="Banking and credit risk" />
+  <img src="https://img.shields.io/badge/Quant_Finance-Learning_%26_Research-176B87?style=flat-square" alt="Quantitative finance learning and research" />
+  <img src="https://img.shields.io/badge/Cloud-Data_Engineering-EA6A20?style=flat-square" alt="Cloud and data engineering" />
 </p>
 
-### How to earn more genuine GitHub achievements
-- Contribute useful changes to public repositories and get pull requests merged.
-- Participate in GitHub Discussions and have helpful answers accepted.
-- Collaborate transparently with other contributors.
-- Maintain and improve repositories that attract genuine stars from users.
-- Take part in open-source projects and community programmes when eligible.
-
-Never create artificial stars, duplicate low-value repositories, or use meaningless pull requests to chase badges. Focus on useful contributions and verifiable project quality.
 
 ---
 
