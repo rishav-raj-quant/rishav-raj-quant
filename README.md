@@ -1,11 +1,8 @@
 # Hello, I'm Rishav Raj 👋
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Role-Senior_Data_Analyst_%26_Quant_Finance-0f172a?style=for-the-badge&logo=python&logoColor=38bdf8" alt="Role" />
-  <img src="https://img.shields.io/badge/AI_ML-Learning_Projects-10b981?style=for-the-badge&logo=affinitydesigner&logoColor=white" alt="Foundry" />
-  <img src="https://img.shields.io/badge/Volatility_Lab-GARCH_%26_HAR--RV_%26_ML-6366f1?style=for-the-badge&logo=apachespark&logoColor=white" alt="Volatility Lab" />
-  <img src="https://img.shields.io/badge/Paradigms-Pure_NumPy_First_Principles-fbbf24?style=for-the-badge&logo=numpy&logoColor=black" alt="First Principles" />
-</p>
+**Senior Data Analyst · Banking & Credit Risk · Data Science & Machine Learning**
+
+I also explore quantitative finance, cloud technologies and applied AI through personal projects.
 
 ### Data Science, Machine Learning & Quantitative Finance
 I am a Senior Data Analyst with experience in banking and credit-risk analytics. My work and learning interests include Python, SQL, machine learning, financial markets, quantitative research and cloud-based data systems. I use this profile to document projects, experiments and concepts I am developing.
@@ -42,7 +39,7 @@ The technology badges below are profile labels, not official GitHub achievements
 
 ---
 
-## 🏛️ Flagship Quantitative Research & Trading Systems
+## Selected quantitative finance and market-data projects
 
 1. **[volatility-forecasting-lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)**
    - Advanced Quantitative Volatility Forecasting & Financial Risk Analytics Platform.
@@ -62,14 +59,14 @@ The technology badges below are profile labels, not official GitHub achievements
    - Stationarity preservation while retaining maximum long-memory financial feature signal.
 
 5. **[kernel-bypass-io](https://github.com/rishav-raj-quant/kernel-bypass-io)**
-   - Ultra-Low Latency Kernel-Bypass I/O Framework: Zero-Copy SPSC Ring Buffers, AF_XDP (XSK), io_uring SQPOLL & DPDK PMD Architecture for High-Frequency Trading.
+   - Learning project exploring kernel-bypass networking concepts, ring buffers, AF_XDP, io_uring and DPDK in the context of market-data systems.
 
 ---
 
-## 🏛️ Master AI/ML Monorepo & Algorithmic Foundry
+## AI and machine-learning learning projects
 
 ### ⚡ **[ai-ml-algorithmic-foundry](https://github.com/rishav-raj-quant/ai-ml-algorithmic-foundry)**
-*The Definitive 16-Module Mathematical AI/ML Foundry & Practice Arena — Built from first principles in vectorized NumPy/SciPy with zero black-box dependencies.*
+*A collection of 16 topic areas for studying and experimenting with machine-learning methods using Python, NumPy and SciPy.*
 
 ```
 ai-ml-algorithmic-foundry/
@@ -115,13 +112,13 @@ ai-ml-algorithmic-foundry/
 
 ## ⚡ High-Frequency Quantitative Engineering & Systems
 
-* **[submicrosecond-lob-engine](https://github.com/rishav-raj-quant/submicrosecond-lob-engine)**: Sub-microsecond matching engine in C++20 with lock-free SPSC queues, contiguous cache-aligned memory arenas, and AVX-512 SIMD parsing.
+* **[submicrosecond-lob-engine](https://github.com/rishav-raj-quant/submicrosecond-lob-engine)**: C++ project exploring limit-order-book data structures, lock-free queues and performance-oriented parsing. Benchmark claims should be read alongside reproducible test conditions.
 * **[helix-live-execution-oms](https://github.com/rishav-raj-quant/helix-live-execution-oms)**: Event-driven algorithmic execution OMS with dynamic Donchian volatility channels and real-time risk guards.
 * **[market_maker_algo](https://github.com/rishav-raj-quant/market_maker_algo)**: Multi-threaded Avellaneda-Stoikov market maker combining Cython C-extensions, Kafka streaming, and Redis caching.
 
 ---
 
-## 🛠️ Technical Mastery & Core Arsenal
+## Tools and technologies explored
 
 ```
 🧠 Machine Learning & Theory :: First-Principles Autograd, Transformers, SDEs, Causal SEMs, GNNs, SNNs, DML
