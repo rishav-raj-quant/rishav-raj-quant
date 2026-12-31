@@ -154,3 +154,16 @@ ai-ml-algorithmic-foundry/
   <img src="https://github-readme-stats.vercel.app/api?username=rishav-raj-quant&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishav-raj-quant&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
 </p>
+
+
+---
+
+## 🤝 Contributing
+
+I welcome focused, evidence-backed improvements to these projects.
+
+- Open an issue with a reproducible example, expected behaviour, and actual behaviour.
+- For documentation changes, explain what is unclear and propose a concise correction.
+- Submit pull requests with a clear scope, setup or test instructions, and a short summary of the change.
+- Keep claims about benchmarks, performance, and research results reproducible and supported by code or references.
+- Preserve the existing Data Science, machine learning, and quantitative research materials when extending this profile.
