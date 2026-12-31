@@ -32,16 +32,22 @@ Alongside my data science and machine-learning work, I work on projects and stru
 - **[FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass)** — financial-data workflows, retrieval-augmented generation over filings, sentiment extraction, simulated execution workflows and quantitative risk concepts.
 - **[Volatility Forecasting Lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)** — statistical and machine-learning approaches to volatility forecasting, with risk measures and forecast evaluation.
 
-### Finance topics and casework
+### PGCSM finance coursework and practical work
 
-- **Equity research:** reading annual reports, analysing financial statements, understanding business and industry drivers, ratio analysis and valuation.
-- **Corporate finance:** working-capital analysis, cost of capital, WACC, CAPM, FCFF and capital-structure decisions.
-- **Fixed income:** bond pricing, yield measures, duration, convexity and yield-curve concepts.
-- **Derivatives:** options, payoff analysis, put-call parity, Black–Scholes concepts, Greeks and hedging strategies.
-- **Banking and risk:** credit-risk analytics, risk measurement, portfolio risk and regulatory concepts.
-- **Indian securities markets:** market structure, securities-market regulation and institutional-market concepts.
+My PGCSM finance programme gives me structured exposure to core areas of financial services. Relevant coursework includes:
 
-I use Python, SQL, statistical modelling and data analysis to connect these finance topics with practical analytical work. The repositories above contain a mixture of projects, experiments and learning material; I distinguish those from independently validated production systems and do not present study topics as professional certifications or investment advice.
+- **Financial Reporting & Analysis:** interpreting financial statements, analysing reported performance and understanding key financial ratios.
+- **Equity Analysis & Valuation:** company and annual-report analysis, business drivers and valuation approaches.
+- **Corporate Finance:** working-capital analysis, cost of capital, WACC, CAPM, FCFF and capital-structure decisions.
+- **Fixed Income Securities:** bond valuation, yields and interest-rate risk concepts.
+- **Derivatives & Risk Management I–II:** options and futures, payoff analysis, put-call parity, Black–Scholes valuation, option Greeks and risk-management applications.
+- **Securities Market Regulations:** the regulatory framework and functioning of Indian securities markets.
+- **Additional areas:** Treasury, Portfolio Management, Forex & International Finance, Mutual Funds, PE/VC, ESG and Financial Modelling.
+- **Smart Lab Trading I–III:** practical market and trading exercises.
+
+A practical coursework example is my Smart Lab Trading project on **Black–Scholes Valuation and Sensitivity Analysis**. The assignment involved valuing six in-the-money, at-the-money and out-of-the-money call and put options on a NIFTY 50 constituent, and analysing historical/implied volatility and the option Greeks: Delta, Gamma, Theta, Vega and Rho.
+
+I use Python, SQL, statistical modelling and data analysis to connect finance concepts with practical analytical work. The coursework above describes areas covered in my programme; it should not be read as a claim of professional certification or expertise in every topic. The repositories contain a mixture of projects, experiments and learning material, and I distinguish those from independently validated production systems.
 
 
 ### GitHub achievements
