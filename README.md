@@ -114,7 +114,7 @@ The technology badges below are profile labels, not official GitHub achievements
 1. **[volatility-forecasting-lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)**
    - Volatility forecasting experiments using statistical and machine-learning models.
    - GARCH(1,1), EGARCH, GJR-GARCH, Corsi HAR-RV, Random Forest, LightGBM, XGBoost, and PyTorch LSTM/TCN/Attention.
-   - Multi-horizon forecasting ($1d, 5d, 10d, 20d$), Patton QLIKE loss, Diebold-Mariano testing, Value at Risk (VaR), Expected Shortfall (CVaR), Basel backtesting (Kupiec & Christoffersen), and interactive Streamlit workstation.
+   - Multi-horizon forecasting ($1d, 5d, 10d, 20d$), Patton QLIKE loss, Diebold-Mariano testing, Value at Risk (VaR), Expected Shortfall (CVaR), VaR backtesting with Kupiec and Christoffersen tests, and interactive Streamlit workstation.
 
 2. **[microstructure-optimal-execution](https://github.com/rishav-raj-quant/microstructure-optimal-execution)**
    - Stochastic Liquidation Control: Almgren-Chriss Viscosity Dynamics, Avellaneda-Stoikov HJB & Cartea-Jaimungal Drift Execution.
@@ -122,11 +122,11 @@ The technology badges below are profile labels, not official GitHub achievements
 
 3. **[conformal-risk-control](https://github.com/rishav-raj-quant/conformal-risk-control)**
    - Distribution-Free Conformal Prediction, Non-Exchangeable Online ACI & Monotonic Risk Control Bounds.
-   - Finite-sample valid prediction intervals for financial return and risk distributions.
+   - Split-conformal intervals and online ACI experiments; standard finite-sample marginal coverage relies on exchangeability.
 
 4. **[fractional-timeseries-engine](https://github.com/rishav-raj-quant/fractional-timeseries-engine)**
    - Fractional Differencing Memory Optimization, Multi-Method Hurst Estimators & Rough Volterra Path Engine.
-   - Stationarity preservation while retaining maximum long-memory financial feature signal.
+   - Fractional differencing, Hurst estimation and rough-volatility simulation; no predictive benefit is assumed.
 
 5. **[kernel-bypass-io](https://github.com/rishav-raj-quant/kernel-bypass-io)**
    - Learning project exploring kernel-bypass networking concepts, ring buffers, AF_XDP, io_uring and DPDK in the context of market-data systems.
