@@ -53,6 +53,9 @@ I work at the intersection of data analytics, machine learning and financial ser
 | **NLP and sentiment analysis** | Transformer-based text classification and sentiment-analysis pipeline concepts. | [BERT Sentiment Analyzer](https://github.com/rishav-raj-quant/Transformer-based-NLP-Pipeline-BERT-Sentiment-Analyzer) |
 | **Unsupervised learning** | Customer segmentation, clustering workflows and cluster-quality evaluation concepts. | [Customer Segmentation with K-Means](https://github.com/rishav-raj-quant/CustomerSegmentationKMeans) |
 | **Applied predictive analytics** | Supervised binary classification and predictive modelling on structured sonar data. | [Sonar Data Analysis](https://github.com/rishav-raj-quant/Sonar-Data-Analysis-Critical-Object-Prediction-) |
+| **Recommendation systems** | Collaborative and content-based filtering, matrix-factorisation concepts and recommendation evaluation workflows. | [Netflix Improved Recommendation System](https://github.com/rishav-raj-quant/Netflix-Improved-Recommendation-System) |
+| **Algorithmic optimisation** | Vehicle-routing problem concepts, route heuristics and logistics optimisation experiments in a credited personal fork. | [Fleet Route Optimizer](https://github.com/rishav-raj-quant/fleet-route-optimizer) |
+| **ML foundations and distance-based learning** | K-nearest-neighbour classification/regression, distance metrics, feature scaling and model evaluation through guided notebooks. | [KNN Machine Learning Guide](https://github.com/rishav-raj-quant/KNN-Machine-Learning-Complete-Guide) |
 
 For financial reporting and equity analysis, I connect statement reading, annual-report review and valuation concepts with the data-analysis skills above. Those activities are part of my broader finance work; I have not presented them as a separate software repository where no dedicated project link is available.
 
