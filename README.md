@@ -42,7 +42,7 @@ The technology badges below are profile labels, not official GitHub achievements
 ## Selected quantitative finance and market-data projects
 
 1. **[volatility-forecasting-lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)**
-   - Advanced Quantitative Volatility Forecasting & Financial Risk Analytics Platform.
+   - Volatility forecasting experiments using statistical and machine-learning models.
    - GARCH(1,1), EGARCH, GJR-GARCH, Corsi HAR-RV, Random Forest, LightGBM, XGBoost, and PyTorch LSTM/TCN/Attention.
    - Multi-horizon forecasting ($1d, 5d, 10d, 20d$), Patton QLIKE loss, Diebold-Mariano testing, Value at Risk (VaR), Expected Shortfall (CVaR), Basel backtesting (Kupiec & Christoffersen), and interactive Streamlit workstation.
 
