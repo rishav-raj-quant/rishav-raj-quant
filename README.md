@@ -35,6 +35,19 @@ I work at the intersection of data analytics, machine learning and financial ser
 - **Data engineering and deployment concepts:** ETL workflows, data pipelines, APIs, cloud platforms, Docker and reproducible project structures.
 
 ### Selected projects connecting data science with finance
+### Skills in practice: project evidence
+
+| Area | What I explore or apply | Where to see it |
+|---|---|---|
+| **Credit-risk modelling** | Borrower-risk assessment, predictive modelling, logistic regression and tree-based/neural-network approaches, with validation and calibration as part of the project methodology. | [Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis) |
+| **Probabilistic modelling** | Hidden Markov Models, Gaussian and Student-t emissions, filtered regime probabilities, transition forecasts and model-selection diagnostics. | [NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm) |
+| **Time-series and volatility** | Historical and range-based volatility estimators, EWMA, ARCH/GARCH-family models, HAR-RV, ML/DL forecasts and multi-horizon evaluation. | [Volatility Forecasting Lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab) |
+| **Risk measurement** | VaR, Expected Shortfall, forecast-loss comparisons and backtesting concepts, including Kupiec and Christoffersen tests. | [Volatility Forecasting Lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab) |
+| **Core ML implementation** | Supervised and unsupervised learning, neural-network foundations, optimisation, causal inference, time-series methods and statistical testing. | [AI/ML Algorithmic Foundry](https://github.com/rishav-raj-quant/ai-ml-algorithmic-foundry) |
+| **Financial data and GenAI** | Financial-data ingestion, retrieval over filings, structured sentiment extraction and simulated execution workflows with risk checkpoints. | [FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass) |
+
+For financial reporting and equity analysis, I connect statement reading, annual-report review and valuation concepts with the data-analysis skills above. Those activities are part of my broader finance work; I have not presented them as a separate software repository where no dedicated project link is available.
+
 
 - **[Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis)** — data analysis and predictive modelling applied to borrower risk assessment and credit decisions.
 - **[NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm)** — hidden Markov models for exploring market regimes across NIFTY 50, BANKNIFTY and India VIX, supported by walk-forward evaluation and statistical diagnostics.
