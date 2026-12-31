@@ -21,34 +21,30 @@ This profile includes a mix of personal projects, learning exercises and researc
 - **Finance:** financial statement analysis, derivatives and quantitative research.
 - **Engineering:** APIs, cloud fundamentals, data pipelines and reproducible development.
 
-## Finance, markets and risk
+## Data science, banking and financial markets
 
-Alongside my data science and machine-learning work, I work on projects and structured learning in banking, financial markets and quantitative risk. This includes both applied analytics and finance case studies.
+My main technical background is in data analysis, Python, SQL and machine learning, with an interest in applying these tools to banking, financial statements and market data. I enjoy working across the connection between data and finance: understanding what the numbers say, building analytical models, and evaluating what those models can and cannot tell us.
 
-### Selected finance and risk projects
+### Selected projects connecting data and finance
 
-- **[Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis)** — borrower risk assessment, predictive modelling and the use of machine-learning methods in credit decisions.
-- **[NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm)** — market-regime modelling for NIFTY 50, BANKNIFTY and India VIX, with walk-forward evaluation, transaction-cost assumptions and statistical diagnostics.
-- **[FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass)** — financial-data workflows, retrieval-augmented generation over filings, sentiment extraction, simulated execution workflows and quantitative risk concepts.
-- **[Volatility Forecasting Lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)** — statistical and machine-learning approaches to volatility forecasting, with risk measures and forecast evaluation.
+- **[Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis)** — applies data analysis and machine-learning methods to borrower risk assessment and credit-related questions.
+- **[NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm)** — explores hidden Markov models and market-regime analysis using NIFTY 50, BANKNIFTY and India VIX data, with walk-forward evaluation and statistical diagnostics.
+- **[Volatility Forecasting Lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)** — brings together time-series analysis and machine learning to study volatility forecasts, forecast errors and market-risk measures.
+- **[FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass)** — explores financial-document workflows, retrieval-augmented generation over filings, sentiment extraction and quantitative-risk concepts.
+- **[AI/ML Algorithmic Foundry](https://github.com/rishav-raj-quant/ai-ml-algorithmic-foundry)** — a collection of learning and implementation work across machine learning, time series, statistical testing, model evaluation and data engineering.
 
-### PGCSM finance coursework and practical work
+### Finance and analytical areas I work on
 
-My PGCSM finance programme gives me structured exposure to core areas of financial services. Relevant coursework includes:
+- **Financial reporting and company analysis:** reading financial statements and annual reports, understanding revenue, profitability, cash flows, working capital and financial ratios.
+- **Equity research and valuation:** analysing businesses and industries, comparing company performance, and learning valuation approaches.
+- **Corporate finance:** cost of capital, WACC, CAPM, FCFF, working-capital forecasting and capital-structure decisions.
+- **Derivatives:** options and futures, payoff structures, put-call parity, Black–Scholes valuation, and the role of Delta, Gamma, Theta, Vega and Rho.
+- **Fixed income and markets:** bond pricing, yields, duration, convexity, yield curves and interest-rate risk.
+- **Banking and risk:** credit-risk analysis, risk measurement, portfolio concepts, hedging and the Indian securities-market framework.
 
-- **Financial Reporting & Analysis:** interpreting financial statements, analysing reported performance and understanding key financial ratios.
-- **Equity Analysis & Valuation:** company and annual-report analysis, business drivers and valuation approaches.
-- **Corporate Finance:** working-capital analysis, cost of capital, WACC, CAPM, FCFF and capital-structure decisions.
-- **Fixed Income Securities:** bond valuation, yields and interest-rate risk concepts.
-- **Derivatives & Risk Management I–II:** options and futures, payoff analysis, put-call parity, Black–Scholes valuation, option Greeks and risk-management applications.
-- **Securities Market Regulations:** the regulatory framework and functioning of Indian securities markets.
-- **Additional areas:** Treasury, Portfolio Management, Forex & International Finance, Mutual Funds, PE/VC, ESG and Financial Modelling.
-- **Smart Lab Trading I–III:** practical market and trading exercises.
+I have also worked through a practical **Black–Scholes valuation and sensitivity-analysis exercise**, comparing in-the-money, at-the-money and out-of-the-money NIFTY 50 constituent options and examining volatility and the option Greeks.
 
-A practical coursework example is my Smart Lab Trading project on **Black–Scholes Valuation and Sensitivity Analysis**. The assignment involved valuing six in-the-money, at-the-money and out-of-the-money call and put options on a NIFTY 50 constituent, and analysing historical/implied volatility and the option Greeks: Delta, Gamma, Theta, Vega and Rho.
-
-I use Python, SQL, statistical modelling and data analysis to connect finance concepts with practical analytical work. The coursework above describes areas covered in my programme; it should not be read as a claim of professional certification or expertise in every topic. The repositories contain a mixture of projects, experiments and learning material, and I distinguish those from independently validated production systems.
-
+My aim is to bring these areas together: use data science to investigate financial questions, and use financial understanding to give analytical results the right context. The repositories represent a mix of applied work, experiments and ongoing learning; the topics listed here are areas I explore, not a claim of professional certification or expertise in every subject.
 
 ### GitHub achievements
 
