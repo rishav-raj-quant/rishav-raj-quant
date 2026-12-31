@@ -21,6 +21,19 @@ This profile includes a mix of personal projects, learning exercises and researc
 - **Finance:** financial statement analysis, derivatives and quantitative research.
 - **Engineering:** APIs, cloud fundamentals, data pipelines and reproducible development.
 
+## Finance and risk
+
+Alongside data science, I am developing my understanding of financial markets, investment analysis and risk management. My current learning areas include financial statement analysis, equity valuation, corporate finance, fixed income, derivatives and banking risk.
+
+A few related repositories:
+
+- **[Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis):** an earlier project exploring borrower risk assessment and predictive modelling.
+- **[NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm):** a market-regime research project using Indian market data, walk-forward evaluation and transaction-cost-aware backtesting. The README documents both the model results and limitations.
+- **[FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass):** a learning project connecting financial data, language-model workflows and quantitative risk concepts.
+
+These repositories represent different stages of project work and learning. They should not be interpreted as investment recommendations or evidence of professional portfolio-management experience. I am still building a separate body of equity-research work, including company analysis and valuation reports.
+
+
 ### GitHub achievements
 
 Official GitHub achievements are awarded by GitHub when account activity meets its criteria. They cannot be added manually. [View the live achievements section](https://github.com/rishav-raj-quant?tab=achievements).
