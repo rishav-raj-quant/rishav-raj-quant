@@ -1,6 +1,6 @@
 # Hello, I'm Rishav Raj 👋
 
-**Senior Data Analyst · Banking & Credit Risk · Data Science & Machine Learning**
+**Senior Data Analyst · Data Science & Machine Learning · Banking, Finance & Quantitative Risk**
 
 I also explore quantitative finance, cloud technologies and applied AI through personal projects.
 
@@ -21,17 +21,27 @@ This profile includes a mix of personal projects, learning exercises and researc
 - **Finance:** financial statement analysis, derivatives and quantitative research.
 - **Engineering:** APIs, cloud fundamentals, data pipelines and reproducible development.
 
-## Finance and risk
+## Finance, markets and risk
 
-Alongside data science, I am developing my understanding of financial markets, investment analysis and risk management. My current learning areas include financial statement analysis, equity valuation, corporate finance, fixed income, derivatives and banking risk.
+Alongside my data science and machine-learning work, I work on projects and structured learning in banking, financial markets and quantitative risk. This includes both applied analytics and finance case studies.
 
-A few related repositories:
+### Selected finance and risk projects
 
-- **[Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis):** an earlier project exploring borrower risk assessment and predictive modelling.
-- **[NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm):** a market-regime research project using Indian market data, walk-forward evaluation and transaction-cost-aware backtesting. The README documents both the model results and limitations.
-- **[FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass):** a learning project connecting financial data, language-model workflows and quantitative risk concepts.
+- **[Credit Risk Analysis](https://github.com/rishav-raj-quant/Credit_risk_analysis)** — borrower risk assessment, predictive modelling and the use of machine-learning methods in credit decisions.
+- **[NSE Regime HMM](https://github.com/rishav-raj-quant/nse-regime-hmm)** — market-regime modelling for NIFTY 50, BANKNIFTY and India VIX, with walk-forward evaluation, transaction-cost assumptions and statistical diagnostics.
+- **[FinGenAI Masterclass](https://github.com/rishav-raj-quant/FinGenAI-Masterclass)** — financial-data workflows, retrieval-augmented generation over filings, sentiment extraction, simulated execution workflows and quantitative risk concepts.
+- **[Volatility Forecasting Lab](https://github.com/rishav-raj-quant/volatility-forecasting-lab)** — statistical and machine-learning approaches to volatility forecasting, with risk measures and forecast evaluation.
 
-These repositories represent different stages of project work and learning. They should not be interpreted as investment recommendations or evidence of professional portfolio-management experience. I am still building a separate body of equity-research work, including company analysis and valuation reports.
+### Finance topics and casework
+
+- **Equity research:** reading annual reports, analysing financial statements, understanding business and industry drivers, ratio analysis and valuation.
+- **Corporate finance:** working-capital analysis, cost of capital, WACC, CAPM, FCFF and capital-structure decisions.
+- **Fixed income:** bond pricing, yield measures, duration, convexity and yield-curve concepts.
+- **Derivatives:** options, payoff analysis, put-call parity, Black–Scholes concepts, Greeks and hedging strategies.
+- **Banking and risk:** credit-risk analytics, risk measurement, portfolio risk and regulatory concepts.
+- **Indian securities markets:** market structure, securities-market regulation and institutional-market concepts.
+
+I use Python, SQL, statistical modelling and data analysis to connect these finance topics with practical analytical work. The repositories above contain a mixture of projects, experiments and learning material; I distinguish those from independently validated production systems and do not present study topics as professional certifications or investment advice.
 
 
 ### GitHub achievements
